@@ -27,5 +27,6 @@ jobs:
         run: npm run build
       # Run tests
       - name: Run tests
-        run: npm test
-        echo "Tests completed successfully"
+        run: |
+          npm test
+          echo "Tests completed successfully"
